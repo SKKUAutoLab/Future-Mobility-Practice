@@ -22,7 +22,7 @@ if __name__ == "__main__":
 
             """ Object Detection (Traffic Light Circle) """
             #################### YOU MUST EDIT ONLY HERE ####################
-            #color = env.object_detection(frame0, sample=16, print_enable=True)
+            color = env.object_detection(frame0, sample=16, print_enable=True)
             #################################################################
 
             # Process Termination (If you input the 'q', camera scanning is ended.)
